@@ -25,7 +25,7 @@ The **ID Card Generator** is a web-based application that allows users to enter 
 
 ### Step 1: Clone the repository
 ```bash
-git clone <repository-url>
+git clone git@github.com:pollengun/IDCardGenerator.git
 cd IdCardGenerator
 ```
 
