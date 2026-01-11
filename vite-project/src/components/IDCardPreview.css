@@ -1,0 +1,121 @@
+.id-card-preview {
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 1.5rem;
+}
+
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.preview-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.25rem;
+}
+
+.preview-subtitle {
+  font-size: 0.875rem;
+  color: var(--text-light);
+}
+
+.preview-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.preview-actions select {
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-white);
+  font-size: 0.875rem;
+}
+
+.single-preview {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.grid-preview {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.preview-item {
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.12s ease;
+}
+
+.preview-item:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.25);
+}
+
+.preview-item.selected {
+  box-shadow: 0 6px 18px rgba(59,130,246,0.15);
+  transform: translateY(-4px);
+  border-radius: 8px;
+}
+
+.single-preview.selected {
+  box-shadow: 0 8px 20px rgba(59,130,246,0.18);
+  transform: translateY(-2px);
+  border-radius: 8px;
+}
+
+.preview-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-actions {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btn-preview {
+  background: var(--bg-white);
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+
+.preview-note {
+  padding: 1rem;
+  background-color: var(--bg-blue-50);
+  border-radius: var(--radius-lg);
+  color: #1e40af;
+  font-size: 0.875rem;
+}
+
+.note-bold {
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .grid-preview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-preview {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
